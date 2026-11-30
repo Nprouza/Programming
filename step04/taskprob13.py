@@ -1,3 +1,8 @@
+# Name: Nick Prouza
+# Date: November 30, 2026
+# Count and add until zero
+
+
 total = 0
 count = 0
 

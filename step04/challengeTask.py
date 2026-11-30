@@ -1,3 +1,8 @@
+# Name: Nick Prouza
+# Date: November 30, 2026
+# class score summary
+
+
 PASSING_SCORE = 70
 
 # Input

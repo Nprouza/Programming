@@ -1,3 +1,6 @@
+# Name: Nick Prouza
+# Date: November 30, 2026
+# positive or negative
 
 number = int(input('Enter a number (0 to stop): '))
 

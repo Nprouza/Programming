@@ -1,3 +1,7 @@
+# Name: Nick Prouza
+# Date: November 30, 2026
+# Averyage of five test scores
+
 total = 0
 
 for _  in range(5):
