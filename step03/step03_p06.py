@@ -1,7 +1,6 @@
 # Name: Nick Prouza
 # Date: November 30, 2026
-# Program Name: Check the Range First
-
+# Program Name: rating
 # Input
 rating = int(input("Rating (1-5): "))
 
