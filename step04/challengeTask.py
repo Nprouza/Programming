@@ -38,6 +38,6 @@ if passing == 0:
 print()
 print("--- Class Summary ---")
 print(f"Students:  {students}")
-print(f"Average:   {average:.1f}")
+print(f"Average Score:   {average:.1f}")
 print(f"Passing:   {passing}")
 print(f"Chart:     {chart}")
