@@ -1,6 +1,6 @@
 # Name: Nick Prouza
 # Date: November 30, 2026
-# Ask agaon until it is in range
+# Ask again until it is in range
 
 rating = int(input('Rate the movie (1-10): '))
 
