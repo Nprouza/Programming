@@ -4,8 +4,8 @@ import colorsys
 t = turtle.Turtle()
 s = turtle.Screen()
 s.bgcolor("black")
-t.speed(0)
-turtle.tracer(4, 0)
+t.speed(5)
+turtle.tracer(4, 10)
 h = 0.0
 n = 120
 for i in range(250):
