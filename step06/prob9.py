@@ -1,8 +1,8 @@
 temps = [61, 58, 67, 72, 64, 59, 70]
-lowest_idx = 0
+lowest_temp = 0
 
 for i in range(len(temps)):
-    if temps[i] < temps[lowest_idx]:
-        lowest_idx = i
+    if temps[i] < temps[lowest_temp]:
+        lowest_temp = i
 
-print(f"Lowest: {temps[lowest_idx]} on day {lowest_idx + 1}")
+print(f"Lowest: {temps[lowest_temp]} on day {lowest_temp + 1}")
