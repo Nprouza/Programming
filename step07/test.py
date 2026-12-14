@@ -1,7 +1,17 @@
-text = input('enter some text: ')
+# Name: Nick Prouza
+# Date: 12 December
+# Program: Price list - ask for prices and prints formatted as $
 
-count = 0
-for i in text:
-    if i == 'j':
-        count = count + 1
-print(f'th letter j appears {count} times')
+def get_prices(count):
+    prices = []
+    for i in range(count):
+        price = float(input(f"Price {i +1}: "))
+        prices.append(price)
+    return prices
+
+def print_prices(prices):
+    for i in range (len(prices)):
+        print(f"Item {i + 1}: ${prices[i]:.2f}")
+
+prices = get_prices(4)
+print_prices(prices)
